@@ -30,7 +30,7 @@
 
 ## GitHub 仓库
 
-https://github.com/[组长用户名]/dshw--panel
+https://github.com/guohcc/dshw--panel
 
 
 ## 主要发现（3-5 条）
